@@ -6,6 +6,7 @@ interface TeamMemberCardProps {
   name: string;
   role: string;
   bio: string;
+  professionalBg: string[];
   image: string;
   qualifications: string[];
   experience: string;
@@ -18,6 +19,7 @@ export function TeamMemberCard({
   name,
   role,
   bio,
+  professionalBg,
   image,
   qualifications,
   experience,
@@ -81,7 +83,17 @@ export function TeamMemberCard({
         <p className={cn('mt-4 text-[var(--text-secondary)] leading-relaxed flex-1', executive ? 'text-[15px]' : 'text-sm line-clamp-3')}>
           {bio}
         </p>
+        <section className="space-y-3 mt-2">
+          <h3 className="text-sm font-semibold uppercase tracking-wider text-[var(--text-primary)]">
+            Professional Experience
+          </h3>
 
+          <ul className="list-disc space-y-2 pl-5 text-sm text-[var(--text-secondary)]">
+            {professionalBg.map((q) => (
+              <li key={q}>{q}</li>
+            ))}
+          </ul>
+        </section> 
         {/* Social links */}
         <div className="mt-5 flex gap-3">
           {linkedin && (

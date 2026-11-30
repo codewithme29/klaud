@@ -6,6 +6,7 @@ import { Footer } from '@/components/layout/Footer';
 import { BackToTop } from '@/components/layout/BackToTop';
 import { FloatingWhatsApp } from '@/features/whatsapp/FloatingWhatsApp';
 import { pageTransition } from '@/lib/animations';
+import Certifications from './Certifications';
 
 export default function RootLayout() {
   const location = useLocation();
@@ -28,6 +29,7 @@ export default function RootLayout() {
           <Outlet />
         </motion.main>
       </AnimatePresence>
+      <Certifications/>
       <Footer />
       <BackToTop />
       <FloatingWhatsApp />

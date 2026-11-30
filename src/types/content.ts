@@ -26,6 +26,7 @@ export interface TeamMemberData {
   name: string;
   role: string;
   bio: string;
+  professionalBg: string[];
   image: string;
   qualifications: string[];
   experience: string;

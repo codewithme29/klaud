@@ -28,6 +28,7 @@ export function LeadershipPreview({ variant = 'default' }: LeadershipPreviewProp
             name={member.name}
             role={member.role}
             bio={member.bio}
+            professionalBg={member.professionalBg}
             image={member.image}
             qualifications={member.qualifications}
             experience={member.experience}
