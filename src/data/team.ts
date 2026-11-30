@@ -31,7 +31,7 @@ export const team: TeamMemberData[] = [
    {
     id: 'girish-chandra-srivastava',
     name: 'Er. Girish Chandra Srivastava',
-    role: 'Sr. Consultants (Greenexe Consulting)',
+    role: 'Chartered Engineer',
     bio: 'A seasoned engineering and operations professional with 30 years of industrial experience in plant operations, manufacturing management, process improvement and team leadership. A Mechanical Chartered Engineer and Senior Consultant in Lean Manufacturing, with extensive experience in operational efficiency, production management and workforce development. Skilled in team training, motivation, performance improvement and building effective teams to achieve organizational goals.',
     professionalBg:["Former Plant Head – M/s Autoprofiles Ltd., Lucknow ","Former Unit Head – Kanpur Plastipack Ltd, Kanpur" ,"Senior Consultant – Lean Manufacturing "],
     image: girishImg,
